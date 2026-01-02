@@ -1,0 +1,33 @@
+.css-1lwhjos-MuiPaper-root-MuiDrawer-paper {
+  position: relative !important;
+}
+.drawer {
+  border-right: 1px solid rgba(0, 0, 0, 0.12);
+}
+.uiIcon {
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+  font-size: 1.5rem;
+}
+.uiIcon::before {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.iconName {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  font-size: 1.2rem;
+}
+/* .topTitle {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+} */
+

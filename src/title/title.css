@@ -1,0 +1,13 @@
+.titleCont {
+  align-self: flex-start;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  /* min-height: 50px; */
+  i {
+    display: flex;
+    align-items: center;
+    cursor: w-resize;
+  }
+}

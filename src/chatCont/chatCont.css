@@ -1,0 +1,58 @@
+.chatContainer {
+  width: 90%;
+  max-width: 785px;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  /* @media (max-height: 1024px) {
+     height: 75%;
+    } */
+  @media (max-height: 480px) {
+    height: 60%;
+  }
+}
+
+.msgWrapperAi {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+}
+.msgWrapperUser {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.userCard {
+  display: flex;
+  background-color: lightgrey;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  gap: 10px;
+  align-items: center;
+  width: fit-content;
+  max-width: 500px;
+
+  h5 {
+    margin: 0;
+    font-size: 1rem;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    font-weight: normal;
+  }
+  img {
+    width: 40px;
+    height: 40px;
+  }
+}
+.aiCard {
+  background: none;
+}
+.aiRes {
+  font-size: 1.2rem;
+  margin: 0;
+}
